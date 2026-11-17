@@ -1,15 +1,10 @@
 {
   "note": "Discovery only. Items below were NOT added to PS5 Library; subscription links must be supplied or exposed to an authorized session.",
-  "last_scan_utc": "2026-11-06T12:06:12Z",
+  "last_scan_utc": "2026-11-17T13:24:22Z",
   "pending": [
     {
       "title": "Split Fiction",
       "pspkg_page": "https://pspkg.com/arabic-games/split-fiction-13740.html",
-      "reason": "No publicly accessible verified Game PKG link"
-    },
-    {
-      "title": "Mafia: The Old Country",
-      "pspkg_page": "https://pspkg.com/arabic-games/mafia-the-old-country-13745.html",
       "reason": "No publicly accessible verified Game PKG link"
     }
   ]
