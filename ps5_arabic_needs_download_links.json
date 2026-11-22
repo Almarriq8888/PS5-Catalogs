@@ -1,10 +1,235 @@
 {
   "note": "Discovery only. Items below were NOT added to PS5 Library; subscription links must be supplied or exposed to an authorized session.",
-  "last_scan_utc": "2026-11-17T13:24:22Z",
+  "last_scan_utc": "2026-11-22T12:35:50Z",
   "pending": [
     {
       "title": "Split Fiction",
       "pspkg_page": "https://pspkg.com/arabic-games/split-fiction-13740.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Hellblade: Senua's Sacrifice",
+      "pspkg_page": "https://pspkg.com/arabic-games/hellblade-senua-s-sacrifice-14104.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "The Sinking City 2",
+      "pspkg_page": "https://pspkg.com/arabic-games/the-sinking-city-2-14103.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Mortal Shell 2 Deluxe Edition",
+      "pspkg_page": "https://pspkg.com/arabic-games/mortal-shell-2-deluxe-edition-14102.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Darwin's Paradox",
+      "pspkg_page": "https://pspkg.com/arabic-games/darwin-s-paradox-14098.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Valor Mortis",
+      "pspkg_page": "https://pspkg.com/arabic-games/valor-mortis-14097.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "The First Berserker: Khazan",
+      "pspkg_page": "https://pspkg.com/arabic-games/the-first-berserker-khazan-13747.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Halo: Campaign Evolved Premium Edition",
+      "pspkg_page": "https://pspkg.com/arabic-games/halo-campaign-evolved-premium-edition-14096.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Dead Space",
+      "pspkg_page": "https://pspkg.com/arabic-games/dead-space-14095.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Senua's Saga: Hellblade II",
+      "pspkg_page": "https://pspkg.com/arabic-games/senua-s-saga-hellblade-ii-14093.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Forspoken",
+      "pspkg_page": "https://pspkg.com/arabic-games/forspoken-14094.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "The Medium",
+      "pspkg_page": "https://pspkg.com/arabic-games/the-medium-14092.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Tropico 6",
+      "pspkg_page": "https://pspkg.com/arabic-games/tropico-6-1-14091.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "The Callisto Protocol",
+      "pspkg_page": "https://pspkg.com/arabic-games/the-callisto-protocol-14089.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Astro Bot",
+      "pspkg_page": "https://pspkg.com/arabic-games/astro-bot-14038.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Crimson Desert",
+      "pspkg_page": "https://pspkg.com/arabic-games/crimson-desert-14070.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Captain Tsubasa 2: World Fighters",
+      "pspkg_page": "https://pspkg.com/arabic-games/captain-tsubasa-2-world-fighters-14068.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Silent Hill f",
+      "pspkg_page": "https://pspkg.com/arabic-games/silent-hill-f-13756.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "The Blood of Dawnwalker",
+      "pspkg_page": "https://pspkg.com/arabic-games/the-blood-of-dawnwalker-14056.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Dying Light: The Beast",
+      "pspkg_page": "https://pspkg.com/arabic-games/dying-light-the-beast-14028.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "The Elder Scrolls IV: Oblivion Remastered",
+      "pspkg_page": "https://pspkg.com/arabic-games/the-elder-scrolls-iv-oblivion-remastered-14049.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Vampire: The Masquerade – Bloodlines 2",
+      "pspkg_page": "https://pspkg.com/arabic-games/vampire-the-masquerade-bloodlines-2-14048.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Zorro: The Chronicles",
+      "pspkg_page": "https://pspkg.com/arabic-games/zorro-the-chronicles-14039.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "eFootball 2027",
+      "pspkg_page": "https://pspkg.com/arabic-games/efootball-2027-1-14025.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Horizon Zero Dawn Remastered",
+      "pspkg_page": "https://pspkg.com/arabic-games/horizon-zero-dawn-remastered-14024.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Mafia: The Old Country",
+      "pspkg_page": "https://pspkg.com/arabic-games/mafia-the-old-country-13745.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Onimusha: Way of the Sword",
+      "pspkg_page": "https://pspkg.com/arabic-games/onimusha-way-of-the-sword-14009.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "God of War: Sons of Sparta",
+      "pspkg_page": "https://pspkg.com/arabic-games/god-of-war-sons-of-sparta-13994.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Cronos The New Dawn",
+      "pspkg_page": "https://pspkg.com/arabic-games/cronos-the-new-dawn-13737.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Hell Is Us",
+      "pspkg_page": "https://pspkg.com/arabic-games/hell-is-us-13733.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Assassin's Creed Valhalla",
+      "pspkg_page": "https://pspkg.com/arabic-games/assassin-s-creed-valhalla-1-13996.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Returnal",
+      "pspkg_page": "https://pspkg.com/arabic-games/returnal-13782.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Indiana Jones and the Great Circle",
+      "pspkg_page": "https://pspkg.com/arabic-games/indiana-jones-and-the-great-circle-13777.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Marvel's Spider-Man Remastered",
+      "pspkg_page": "https://pspkg.com/arabic-games/marvel-s-spider-man-remastered-13968.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Pragmata",
+      "pspkg_page": "https://pspkg.com/arabic-games/pragmata-13744.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Assassin's Creed Shadows",
+      "pspkg_page": "https://pspkg.com/arabic-games/assassin-s-creed-shadows-13755.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "DOOM: The Dark Ages",
+      "pspkg_page": "https://pspkg.com/arabic-games/doom-the-dark-ages-13784.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Days Gone Remastered",
+      "pspkg_page": "https://pspkg.com/arabic-games/days-gone-remastered-13766.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Wuchang: Fallen Feathers",
+      "pspkg_page": "https://pspkg.com/arabic-games/wuchang-fallen-feathers-13785.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Remnant II",
+      "pspkg_page": "https://pspkg.com/arabic-games/remnant-ii-13760.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Kingdom Come Deliverance 2",
+      "pspkg_page": "https://pspkg.com/arabic-games/kingdom-come-deliverance-2-13731.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "INDIKA",
+      "pspkg_page": "https://pspkg.com/arabic-games/indika-13759.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "MindsEye",
+      "pspkg_page": "https://pspkg.com/arabic-games/mindseye-13748.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "RoboCop Rogue City Unfinished Business",
+      "pspkg_page": "https://pspkg.com/arabic-games/robocop-rogue-city-unfinished-business-13734.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Sonic Racing CrossWorlds",
+      "pspkg_page": "https://pspkg.com/arabic-games/sonic-racing-crossworlds-13736.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "FC 26",
+      "pspkg_page": "https://pspkg.com/arabic-games/fc-26-arabic-272.html",
       "reason": "No publicly accessible verified Game PKG link"
     }
   ]
