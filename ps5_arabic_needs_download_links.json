@@ -1,6 +1,6 @@
 {
   "note": "Discovery only. Items below were NOT added to PS5 Library; subscription links must be supplied or exposed to an authorized session.",
-  "last_scan_utc": "2026-11-29T13:23:51Z",
+  "last_scan_utc": "2026-11-30T15:26:45Z",
   "pending": [
     {
       "title": "Split Fiction",
@@ -10,6 +10,11 @@
     {
       "title": "The Blood of Dawnwalker",
       "pspkg_page": "https://pspkg.com/arabic-games/the-blood-of-dawnwalker-14056.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Grand Theft Auto VI (GTA 6)",
+      "pspkg_page": "https://pspkg.com/arabic-games/grand-theft-auto-vi-14555.html",
       "reason": "No publicly accessible verified Game PKG link"
     },
     {
