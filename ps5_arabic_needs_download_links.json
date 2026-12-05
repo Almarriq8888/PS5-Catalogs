@@ -1,6 +1,6 @@
 {
   "note": "Discovery only. Items below were NOT added to PS5 Library; subscription links must be supplied or exposed to an authorized session.",
-  "last_scan_utc": "2026-12-01T22:38:00Z",
+  "last_scan_utc": "2026-12-05T13:19:53Z",
   "pending": [
     {
       "title": "Grand Theft Auto VI (GTA 6)",
@@ -13,6 +13,16 @@
       "reason": "No publicly accessible verified Game PKG link"
     },
     {
+      "title": "Avatar: Frontiers of Pandora",
+      "pspkg_page": "https://pspkg.com/arabic-games/avatar-frontiers-of-pandora-14558.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Mortal Shell 2 Deluxe Edition",
+      "pspkg_page": "https://pspkg.com/arabic-games/mortal-shell-2-deluxe-edition-14102.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
       "title": "Hellblade: Senua's Sacrifice",
       "pspkg_page": "https://pspkg.com/arabic-games/hellblade-senua-s-sacrifice-14104.html",
       "reason": "No publicly accessible verified Game PKG link"
@@ -20,11 +30,6 @@
     {
       "title": "The Sinking City 2",
       "pspkg_page": "https://pspkg.com/arabic-games/the-sinking-city-2-14103.html",
-      "reason": "No publicly accessible verified Game PKG link"
-    },
-    {
-      "title": "Mortal Shell 2 Deluxe Edition",
-      "pspkg_page": "https://pspkg.com/arabic-games/mortal-shell-2-deluxe-edition-14102.html",
       "reason": "No publicly accessible verified Game PKG link"
     },
     {
