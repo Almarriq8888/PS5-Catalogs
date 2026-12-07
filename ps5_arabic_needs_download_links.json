@@ -1,6 +1,6 @@
 {
   "note": "Discovery only. Items below were NOT added to PS5 Library; subscription links must be supplied or exposed to an authorized session.",
-  "last_scan_utc": "2026-12-05T13:19:53Z",
+  "last_scan_utc": "2026-12-07T15:19:44Z",
   "pending": [
     {
       "title": "Grand Theft Auto VI (GTA 6)",
@@ -13,13 +13,28 @@
       "reason": "No publicly accessible verified Game PKG link"
     },
     {
-      "title": "Avatar: Frontiers of Pandora",
-      "pspkg_page": "https://pspkg.com/arabic-games/avatar-frontiers-of-pandora-14558.html",
+      "title": "Aphelion",
+      "pspkg_page": "https://pspkg.com/arabic-games/aphelion-14599.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Star Wars Outlaws",
+      "pspkg_page": "https://pspkg.com/arabic-games/star-wars-outlaws-14598.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Avowed",
+      "pspkg_page": "https://pspkg.com/arabic-games/avowed-14597.html",
       "reason": "No publicly accessible verified Game PKG link"
     },
     {
       "title": "Mortal Shell 2 Deluxe Edition",
       "pspkg_page": "https://pspkg.com/arabic-games/mortal-shell-2-deluxe-edition-14102.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Avatar: Frontiers of Pandora",
+      "pspkg_page": "https://pspkg.com/arabic-games/avatar-frontiers-of-pandora-14558.html",
       "reason": "No publicly accessible verified Game PKG link"
     },
     {
@@ -60,11 +75,6 @@
     {
       "title": "Senua's Saga: Hellblade II",
       "pspkg_page": "https://pspkg.com/arabic-games/senua-s-saga-hellblade-ii-14093.html",
-      "reason": "No publicly accessible verified Game PKG link"
-    },
-    {
-      "title": "Forspoken",
-      "pspkg_page": "https://pspkg.com/arabic-games/forspoken-14094.html",
       "reason": "No publicly accessible verified Game PKG link"
     },
     {
