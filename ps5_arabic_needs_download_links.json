@@ -1,6 +1,6 @@
 {
   "note": "Discovery only. Items below were NOT added to PS5 Library; subscription links must be supplied or exposed to an authorized session.",
-  "last_scan_utc": "2026-12-08T15:30:23Z",
+  "last_scan_utc": "2026-12-09T17:56:03Z",
   "pending": [
     {
       "title": "Grand Theft Auto VI (GTA 6)",
@@ -10,6 +10,11 @@
     {
       "title": "Split Fiction",
       "pspkg_page": "https://pspkg.com/arabic-games/split-fiction-13740.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "pspkg_page": "https://pspkg.com/arabic-games/the-legend-of-zelda-ocarina-of-time-14621.html",
       "reason": "No publicly accessible verified Game PKG link"
     },
     {
@@ -75,11 +80,6 @@
     {
       "title": "Halo: Campaign Evolved Premium Edition",
       "pspkg_page": "https://pspkg.com/arabic-games/halo-campaign-evolved-premium-edition-14096.html",
-      "reason": "No publicly accessible verified Game PKG link"
-    },
-    {
-      "title": "Dead Space",
-      "pspkg_page": "https://pspkg.com/arabic-games/dead-space-14095.html",
       "reason": "No publicly accessible verified Game PKG link"
     },
     {
