@@ -1,6 +1,6 @@
 {
   "note": "Discovery only. Items below were NOT added to PS5 Library; subscription links must be supplied or exposed to an authorized session.",
-  "last_scan_utc": "2026-12-14T20:52:43Z",
+  "last_scan_utc": "2026-12-16T00:22:39Z",
   "pending": [
     {
       "title": "Grand Theft Auto VI (GTA 6)",
@@ -10,6 +10,11 @@
     {
       "title": "Split Fiction",
       "pspkg_page": "https://pspkg.com/arabic-games/split-fiction-13740.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Mortal Shell 2 Deluxe Edition",
+      "pspkg_page": "https://pspkg.com/arabic-games/mortal-shell-2-deluxe-edition-14102.html",
       "reason": "No publicly accessible verified Game PKG link"
     },
     {
@@ -43,11 +48,6 @@
       "reason": "No publicly accessible verified Game PKG link"
     },
     {
-      "title": "Mortal Shell 2 Deluxe Edition",
-      "pspkg_page": "https://pspkg.com/arabic-games/mortal-shell-2-deluxe-edition-14102.html",
-      "reason": "No publicly accessible verified Game PKG link"
-    },
-    {
       "title": "Avatar: Frontiers of Pandora",
       "pspkg_page": "https://pspkg.com/arabic-games/avatar-frontiers-of-pandora-14558.html",
       "reason": "No publicly accessible verified Game PKG link"
@@ -65,6 +65,11 @@
     {
       "title": "Darwin's Paradox",
       "pspkg_page": "https://pspkg.com/arabic-games/darwin-s-paradox-14098.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Valor Mortis",
+      "pspkg_page": "https://pspkg.com/arabic-games/valor-mortis-14097.html",
       "reason": "No publicly accessible verified Game PKG link"
     },
     {
