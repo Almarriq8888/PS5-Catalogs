@@ -1,6 +1,6 @@
 {
   "note": "Discovery only. Items below were NOT added to PS5 Library; subscription links must be supplied or exposed to an authorized session.",
-  "last_scan_utc": "2026-12-16T00:22:39Z",
+  "last_scan_utc": "2026-12-17T10:58:25Z",
   "pending": [
     {
       "title": "Grand Theft Auto VI (GTA 6)",
@@ -10,6 +10,21 @@
     {
       "title": "Split Fiction",
       "pspkg_page": "https://pspkg.com/arabic-games/split-fiction-13740.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "The Outer Worlds Spacer’s Choice Edition",
+      "pspkg_page": "https://pspkg.com/arabic-games/the-outer-worlds-spacer-s-choice-edition-14696.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Watch Dogs Legion",
+      "pspkg_page": "https://pspkg.com/arabic-games/watch-dogs-legion-14695.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "The Blood of Dawnwalker",
+      "pspkg_page": "https://pspkg.com/arabic-games/the-blood-of-dawnwalker-14056.html",
       "reason": "No publicly accessible verified Game PKG link"
     },
     {
@@ -130,11 +145,6 @@
     {
       "title": "Silent Hill f",
       "pspkg_page": "https://pspkg.com/arabic-games/silent-hill-f-13756.html",
-      "reason": "No publicly accessible verified Game PKG link"
-    },
-    {
-      "title": "The Blood of Dawnwalker",
-      "pspkg_page": "https://pspkg.com/arabic-games/the-blood-of-dawnwalker-14056.html",
       "reason": "No publicly accessible verified Game PKG link"
     },
     {
