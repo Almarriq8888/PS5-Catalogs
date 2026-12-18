@@ -1,6 +1,6 @@
 {
   "note": "Discovery only. Items below were NOT added to PS5 Library; subscription links must be supplied or exposed to an authorized session.",
-  "last_scan_utc": "2026-12-17T10:58:25Z",
+  "last_scan_utc": "2026-12-18T10:33:05Z",
   "pending": [
     {
       "title": "Grand Theft Auto VI (GTA 6)",
@@ -10,6 +10,16 @@
     {
       "title": "Split Fiction",
       "pspkg_page": "https://pspkg.com/arabic-games/split-fiction-13740.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "pspkg_page": "https://pspkg.com/arabic-games/the-legend-of-zelda-ocarina-of-time-14621.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "The Blood of Dawnwalker",
+      "pspkg_page": "https://pspkg.com/arabic-games/the-blood-of-dawnwalker-14056.html",
       "reason": "No publicly accessible verified Game PKG link"
     },
     {
@@ -23,18 +33,8 @@
       "reason": "No publicly accessible verified Game PKG link"
     },
     {
-      "title": "The Blood of Dawnwalker",
-      "pspkg_page": "https://pspkg.com/arabic-games/the-blood-of-dawnwalker-14056.html",
-      "reason": "No publicly accessible verified Game PKG link"
-    },
-    {
       "title": "Mortal Shell 2 Deluxe Edition",
       "pspkg_page": "https://pspkg.com/arabic-games/mortal-shell-2-deluxe-edition-14102.html",
-      "reason": "No publicly accessible verified Game PKG link"
-    },
-    {
-      "title": "The Legend of Zelda: Ocarina of Time",
-      "pspkg_page": "https://pspkg.com/arabic-games/the-legend-of-zelda-ocarina-of-time-14621.html",
       "reason": "No publicly accessible verified Game PKG link"
     },
     {
