@@ -1,6 +1,6 @@
 {
   "note": "Discovery only. Items below were NOT added to PS5 Library; subscription links must be supplied or exposed to an authorized session.",
-  "last_scan_utc": "2026-12-18T10:33:05Z",
+  "last_scan_utc": "2026-12-19T10:02:40Z",
   "pending": [
     {
       "title": "Grand Theft Auto VI (GTA 6)",
@@ -10,6 +10,46 @@
     {
       "title": "Split Fiction",
       "pspkg_page": "https://pspkg.com/arabic-games/split-fiction-13740.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Hogwarts Legacy",
+      "pspkg_page": "https://pspkg.com/arabic-games/hogwarts-legacy-1-14779.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "The Last of Us Part I",
+      "pspkg_page": "https://pspkg.com/arabic-games/the-last-of-us-part-i-14775.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Mario Kart World",
+      "pspkg_page": "https://pspkg.com/arabic-games/mario-kart-world-14774.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "The Witcher 3: Wild Hunt - Complete Edition",
+      "pspkg_page": "https://pspkg.com/arabic-games/the-witcher-3-wild-hunt-complete-edition-14773.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Control Ultimate Edition",
+      "pspkg_page": "https://pspkg.com/arabic-games/control-ultimate-edition-14765.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Dying Light 2 Stay Human",
+      "pspkg_page": "https://pspkg.com/arabic-games/dying-light-2-stay-human-14764.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Survival: Fountain of Youth",
+      "pspkg_page": "https://pspkg.com/arabic-games/survival-fountain-of-youth-14760.html",
+      "reason": "No publicly accessible verified Game PKG link"
+    },
+    {
+      "title": "Pokémon Pokopia",
+      "pspkg_page": "https://pspkg.com/arabic-games/pokemon-pokopia-14757.html",
       "reason": "No publicly accessible verified Game PKG link"
     },
     {
